@@ -36,12 +36,16 @@
     "assistEquip":[
         [
             "迦勒底午茶时光",
-            "手稿之翼"
+            "手稿之翼",
+            "检查报告",
+            "献给幸福的新娘"
         ],
         null,
         [
             "迦勒底午茶时光",
-            "手稿之翼"
+            "手稿之翼",
+            "检查报告",
+            "献给幸福的新娘"
         ]
     ],
     "master_equip":17,
@@ -54,8 +58,8 @@
     "round2_extraStrategy":null,
     "round3_extraStrategy":null,
     "connectMode":"MuMuApi",
-    "snapshotDevice":"{\"name\": \"编号:0_名字:MuMu安卓设备\", \"pkg\": \"com.bilibili.fatego[命运-冠位指定_2.129.1]\", \"appIndex\": 0}",
-    "operateDevice":"{\"name\": \"编号:0_名字:MuMu安卓设备\", \"pkg\": \"com.bilibili.fatego[命运-冠位指定_2.129.1]\", \"appIndex\": 0}",
+    "snapshotDevice":"{\"name\": \"编号:0_名字:Android Device\", \"pkg\": \"com.bilibili.fatego[命运-冠位指定_2.129.0]\", \"appIndex\": 0}",
+    "operateDevice":"{\"name\": \"编号:0_名字:Android Device\", \"pkg\": \"com.bilibili.fatego[命运-冠位指定_2.129.0]\", \"appIndex\": 0}",
     "allNotSkip":1,
     "servantLevel":120,
     "round1_extraSkill":[],
