@@ -1,8 +1,8 @@
 {
     "servant_0_name":"雨之魔女梣",
     "servant_1_name":"雨之魔女梣",
-    "servant_2_name":"诸葛孔明〔埃尔梅罗Ⅱ世〕",
-    "servant_3_name":"喀耳刻",
+    "servant_2_name":"喀耳刻",
+    "servant_3_name":null,
     "servant_4_name":null,
     "servant_5_name":null,
     "dropImage":null,
@@ -36,22 +36,17 @@
     "assistEquip":[
         [
             "迦勒底午茶时光",
-            "检查报告",
-            "献给幸福的新娘",
             "手稿之翼"
         ],
         null,
         [
             "迦勒底午茶时光",
-            "检查报告",
-            "献给幸福的新娘",
             "手稿之翼"
         ]
     ],
     "master_equip":17,
     "usedServant":[
         2,
-        3,
         0,
         1
     ],
@@ -59,8 +54,8 @@
     "round2_extraStrategy":null,
     "round3_extraStrategy":null,
     "connectMode":"MuMuApi",
-    "snapshotDevice":"{\"name\": \"编号:0_名字:Android Device\", \"pkg\": \"com.bilibili.fatego[命运-冠位指定_2.129.0]\", \"appIndex\": 0}",
-    "operateDevice":"{\"name\": \"编号:0_名字:Android Device\", \"pkg\": \"com.bilibili.fatego[命运-冠位指定_2.129.0]\", \"appIndex\": 0}",
+    "snapshotDevice":"{\"name\": \"编号:0_名字:MuMu安卓设备\", \"pkg\": \"com.bilibili.fatego[命运-冠位指定_2.129.1]\", \"appIndex\": 0}",
+    "operateDevice":"{\"name\": \"编号:0_名字:MuMu安卓设备\", \"pkg\": \"com.bilibili.fatego[命运-冠位指定_2.129.1]\", \"appIndex\": 0}",
     "allNotSkip":1,
     "servantLevel":120,
     "round1_extraSkill":[],
@@ -85,17 +80,6 @@
         2,
         4,
         5,
-        [
-            7,
-            1
-        ],
-        8,
-        9,
-        [
-            12,
-            4,
-            3
-        ],
         7,
         8,
         9,
